@@ -42,7 +42,7 @@
 <div align="center">
 
 <a href="https://github.com/UrielJaloto/paygo"><img src="assets/paygo.svg" alt="paygo" /></a>
-<a href="https://github.com/UrielJaloto/surgical-rar-recovery"><img src="assets/surgical-rar-recovery.svg" alt="surgical-rar-recovery" /></a>
+<a href="https://github.com/UrielJaloto/quiet-analytics"><img src="assets/quiet-analytics.svg" alt="quiet-analytics" /></a>
 <a href="https://github.com/UrielJaloto/music-ops"><img src="assets/music-ops.svg" alt="music-ops" /></a>
 
 </div>
